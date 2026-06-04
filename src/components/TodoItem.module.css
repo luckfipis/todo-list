@@ -1,0 +1,91 @@
+.item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 16px;
+  background: var(--bg-card);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius-sm);
+  transition: border-color 0.2s, box-shadow 0.2s, opacity 0.2s;
+  animation: slideIn 0.22s ease;
+}
+
+@keyframes slideIn {
+  from { opacity: 0; transform: translateY(-8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.item:hover {
+  border-color: rgba(16,110,190,0.3);
+  box-shadow: 0 2px 12px rgba(16,110,190,0.07);
+}
+
+.done {
+  opacity: 0.6;
+  border-color: rgba(15,252,190,0.4);
+  background: rgba(240, 253, 246, 0.7);
+}
+
+/* Checkbox */
+.check {
+  flex-shrink: 0;
+  width: 22px;
+  height: 22px;
+  border-radius: 6px;
+  border: 2px solid var(--blue);
+  background: transparent;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background 0.18s, border-color 0.18s;
+  padding: 0;
+}
+
+.done .check {
+  background: var(--mint);
+  border-color: var(--mint-dim);
+  color: var(--blue-dark);
+}
+
+.checkIcon { width: 12px; height: 10px; }
+
+/* Text */
+.text {
+  flex: 1;
+  font-size: 0.95rem;
+  color: var(--text);
+  transition: text-decoration 0.2s, color 0.2s;
+  word-break: break-word;
+}
+
+.done .text {
+  text-decoration: line-through;
+  color: var(--text-light);
+}
+
+/* Remove button */
+.remove {
+  flex-shrink: 0;
+  width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  background: transparent;
+  color: var(--text-light);
+  border-radius: 6px;
+  cursor: pointer;
+  opacity: 0;
+  transition: opacity 0.15s, background 0.15s, color 0.15s;
+}
+
+.item:hover .remove {
+  opacity: 1;
+}
+
+.remove:hover {
+  background: #fff0f0;
+  color: #c0392b;
+}

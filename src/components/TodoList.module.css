@@ -1,0 +1,34 @@
+.list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 48px 20px;
+  color: var(--text-light);
+  text-align: center;
+  gap: 6px;
+}
+
+.emptyIcon {
+  font-size: 2rem;
+  color: var(--mint-dim);
+  display: block;
+  margin-bottom: 8px;
+  animation: pulse 2s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50%       { opacity: 0.5; transform: scale(0.9); }
+}
+
+.empty p { font-size: 0.95rem; }
+
+.emptySub { font-size: 0.82rem; color: var(--text-light); }

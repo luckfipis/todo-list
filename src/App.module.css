@@ -1,0 +1,79 @@
+.main {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 48px 16px 32px;
+  gap: 24px;
+}
+
+/* ── Header ─────────────────────────────── */
+.header {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.logo {
+  font-family: var(--font-head);
+  font-size: 2.6rem;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  color: var(--text);
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  line-height: 1;
+}
+
+.logoAccent {
+  color: var(--mint-dim);
+  font-size: 1.8rem;
+  margin-right: 4px;
+}
+
+.logoBold { color: var(--blue); }
+
+.tagline {
+  font-size: 0.88rem;
+  color: var(--text-mid);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-weight: 300;
+}
+
+/* ── Card ───────────────────────────────── */
+.card {
+  width: 100%;
+  max-width: 560px;
+  background: var(--bg-card);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-lg);
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.divider {
+  height: 1px;
+  background: var(--border);
+  border-radius: 1px;
+  margin: 0 -4px;
+}
+
+/* ── Footer ─────────────────────────────── */
+.footer {
+  font-size: 0.78rem;
+  color: var(--text-light);
+  letter-spacing: 0.04em;
+  text-align: center;
+}
+
+@media (max-width: 600px) {
+  .card { padding: 20px 16px; border-radius: 12px; }
+  .logo { font-size: 2rem; }
+}

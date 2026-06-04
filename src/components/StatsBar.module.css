@@ -1,0 +1,29 @@
+.bar { display: flex; flex-direction: column; gap: 8px; }
+
+.numbers {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.83rem;
+  color: var(--text-mid);
+  flex-wrap: wrap;
+}
+
+.stat strong { color: var(--text); font-weight: 600; }
+.sep { color: var(--border); }
+.pct { color: var(--blue); font-weight: 600; }
+
+.track {
+  height: 6px;
+  background: var(--border);
+  border-radius: 99px;
+  overflow: hidden;
+}
+
+.fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--blue), var(--mint));
+  border-radius: 99px;
+  transition: width 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+  min-width: 0;
+}

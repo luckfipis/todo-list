@@ -1,0 +1,45 @@
+/* ===== CSS VARIABLES — Paleta Azul & Menta ===== */
+:root {
+  --blue:        #106EBE;
+  --blue-dark:   #0A4F8A;
+  --blue-light:  #1A82D8;
+  --mint:        #0FFCBE;
+  --mint-dim:    #0DD9A4;
+  --mint-pale:   #E0FDF6;
+  --bg:          #F0FAFA;
+  --bg-card:     #FFFFFF;
+  --text:        #0D2B3E;
+  --text-mid:    #3A6680;
+  --text-light:  #7AAFC4;
+  --border:      #C8EBF5;
+  --shadow:      0 4px 24px rgba(16, 110, 190, 0.10);
+  --shadow-lg:   0 12px 40px rgba(16, 110, 190, 0.18);
+  --radius:      14px;
+  --radius-sm:   8px;
+  --font-head:   'Syne', sans-serif;
+  --font-body:   'DM Sans', sans-serif;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: var(--font-body);
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  line-height: 1.6;
+}
+
+/* Subtle mesh background */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 80% 60% at 10% 0%, rgba(15,252,190,0.12) 0%, transparent 60%),
+    radial-gradient(ellipse 60% 50% at 90% 100%, rgba(16,110,190,0.10) 0%, transparent 60%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+#root { position: relative; z-index: 1; }
